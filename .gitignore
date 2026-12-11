@@ -1,0 +1,10 @@
+# run output of the scripts
+logs/
+scripts/logs/
+
+# firmware images, dumps and registry backups never belong in the repository
+*.rom
+*.bin
+*.dmp
+*.etl
+*.reg
